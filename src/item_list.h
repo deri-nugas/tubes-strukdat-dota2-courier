@@ -4,7 +4,7 @@
 #include "tipe.h"
 
 /* ADT List_Item: dipakai untuk Katalog dan list anak items milik Hero */
-//apaa yaaa gimana yaa
+//apaa yaaa gimana yaa tes lagi
 void createList(List_Item &L);
 /* I.S. sembarang
    F.S. terbentuk list kosong (L.first = Nil) */
