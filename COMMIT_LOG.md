@@ -1,3 +1,5 @@
 # Commit Log Proyek
 
-Catatan riwayat commit akan dilampirkan di sini setelah pengembangan selesai.
+| Tanggal | Penulis | Ringkasan |
+| :--- | :--- | :--- |
+| 14 Des 2026 | Oktaviana Deri | Setup repo, proyek Code::Blocks, tipe.h, dan kerangka semua modul |
