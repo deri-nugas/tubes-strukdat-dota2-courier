@@ -1,0 +1,6 @@
+#ifndef KARGO_H_INCLUDED
+#define KARGO_H_INCLUDED
+
+
+
+#endif // KARGO_H_INCLUDED

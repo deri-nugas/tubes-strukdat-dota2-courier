@@ -1,0 +1,6 @@
+#ifndef HERO_LIST_H_INCLUDED
+#define HERO_LIST_H_INCLUDED
+
+
+
+#endif // HERO_LIST_H_INCLUDED

@@ -1,0 +1,6 @@
+#ifndef MEKANIK1_H_INCLUDED
+#define MEKANIK1_H_INCLUDED
+
+
+
+#endif // MEKANIK1_H_INCLUDED
