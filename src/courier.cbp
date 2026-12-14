@@ -32,7 +32,20 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="hero_list.cpp" />
+		<Unit filename="hero_list.h" />
+		<Unit filename="item_list.cpp" />
+		<Unit filename="item_list.h" />
+		<Unit filename="kargo.cpp" />
+		<Unit filename="kargo.h" />
 		<Unit filename="main.cpp" />
+		<Unit filename="mekanik1.cpp" />
+		<Unit filename="mekanik1.h" />
+		<Unit filename="mekanik2.cpp" />
+		<Unit filename="mekanik2.h" />
+		<Unit filename="queue.cpp" />
+		<Unit filename="queue.h" />
+		<Unit filename="tipe.h" />
 		<Extensions />
 	</Project>
 </CodeBlocks_project_file>
