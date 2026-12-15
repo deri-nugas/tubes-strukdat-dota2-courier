@@ -3,33 +3,33 @@
 
 #include "tipe.h"
 
-/* ADT Queue (Doubly Linked List dengan head dan tail) */
+/* ADT List_Muatan (kargo kurir) dan Courier */
 
-void createQueue(Queue &Q);
+void createList(List_Muatan &L);
 /* I.S. sembarang
-   F.S. terbentuk queue kosong (head = tail = Nil) */
+   F.S. terbentuk list kosong */
 
-bool isEmpty(Queue Q);
-/* mengembalikan true jika queue kosong */
+Adr_Muatan alokasiMuatan(Infotype_Request x);
+/* mengembalikan address elemen baru dengan info = x dan next = Nil */
 
-Adr_Request alokasiRequest(Infotype_Request x);
-/* mengembalikan address elemen baru dengan info = x, next = Nil, prev = Nil */
-
-void dealokasi(Adr_Request P);
+void dealokasi(Adr_Muatan P);
 /* I.S. P terdefinisi
    F.S. memori P dikembalikan ke sistem */
 
-void enqueue(Queue &Q, Adr_Request P);
+void insertLast(List_Muatan &L, Adr_Muatan P);
 /* I.S. sembarang, P sudah dialokasikan
-   F.S. P menjadi elemen terakhir (tail), memperhatikan kasus queue kosong */
+   F.S. P menjadi elemen terakhir kargo */
 
-void dequeue(Queue &Q, Adr_Request &P);
-/* I.S. queue tidak kosong
-   F.S. P = elemen pertama (head) yang dilepas, memperhatikan kasus tinggal satu elemen */
+void deleteFirst(List_Muatan &L, Adr_Muatan &P);
+/* I.S. kargo tidak kosong
+   F.S. P = elemen pertama yang dilepas, kargo mungkin menjadi kosong */
 
-void printInfo(Queue Q, List_Hero LH);
-/* I.S. queue mungkin kosong
-   F.S. menampilkan semua tiket dari depan ke belakang, nama Hero dicari lewat searchHero */
+void printInfo(List_Muatan L, List_Hero LH);
+/* I.S. kargo mungkin kosong
+   F.S. menampilkan isi kargo (item dan Hero tujuan), atau pesan kosong */
 
+void createCourier(Courier &K);
+/* I.S. sembarang
+   F.S. statusKurir = "IDLE", sisaLangkah = 0, kargo kosong */
 
 #endif // KARGO_H_INCLUDED
