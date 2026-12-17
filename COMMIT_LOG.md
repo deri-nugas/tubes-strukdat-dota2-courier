@@ -11,3 +11,4 @@
 | 17 Des 2026 | Azza Insanul Khalis | Implementasi ADT List_Hero, jualItemHero, dan serahkanMuatan pada hero_list.cpp |
 | 17 Des 2026 | Azza Insanul Khalis | Implementasi menu 1-4 dan 10-12, data awal, validasi input getline, dan dealokasi memori di main.cpp | 
 | 17 Des 2026 | Azza Insanul Khalis | Penyusunan dokumentasi README.md, docs/catatan_kendala.md, docs/catatan_ai.md, dan COMMIT_LOG.md |
+| 17 Des 2026 | Oktaviana Deri | Aktifkan printInfo pada queue.cpp dan kargo.cpp menggunakan searchHero |

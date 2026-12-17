@@ -44,7 +44,6 @@ void deleteFirst(List_Muatan &L, Adr_Muatan &P)
 
 void printInfo(List_Muatan L, List_Hero LH)
 {
-    /*
     if (L.first == Nil) {
         cout << "Kargo kurir kosong." << endl;
     } else {
@@ -63,7 +62,6 @@ void printInfo(List_Muatan L, List_Hero LH)
             no++;
         }
     }
-    */
 }
 
 void createCourier(Courier &K)

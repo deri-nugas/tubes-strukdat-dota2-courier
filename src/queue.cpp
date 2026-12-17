@@ -54,7 +54,7 @@ void dequeue(Queue &Q, Adr_Request &P)
     }
 }
 
-/*void printInfo(Queue Q, List_Hero LH)
+void printInfo(Queue Q, List_Hero LH)
 {
     if (isEmpty(Q)) {
         cout << "Antrean pengiriman kosong." << endl;
@@ -75,4 +75,4 @@ void dequeue(Queue &Q, Adr_Request &P)
             no++;
         }
     }
-} */
+}
