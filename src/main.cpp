@@ -12,7 +12,7 @@
        mekanik1.cpp, dan mekanik2.cpp Oktaviana sudah di-pull dan
        createCourier(Courier &K) tersedia di kargo.h.
    ------------------------------------------------------------------ */
-#define ADA_MODUL_OKTAVIANA 0 // sakelar 0 biar main.cpp bisa di-build mandiri dulu
+#define ADA_MODUL_OKTAVIANA 1 // sakelar 0 biar main.cpp bisa di-build mandiri dulu
 
 #if ADA_MODUL_OKTAVIANA
 // Header milik Oktaviana hanya di-include kalau sakelar diaktifkan (1)

@@ -14,3 +14,4 @@
 | 17 Des 2026 | Oktaviana Deri | Aktifkan printInfo pada queue.cpp dan kargo.cpp menggunakan searchHero |
 | 17 Des 2026 | Oktaviana Deri | Implementasi hitungTiketHero, cekSlotHero, dan beliItem pada mekanik1.cpp |
 | 17 Des 2026 | Oktaviana Deri | Implementasi jalankanStep pada mekanik2.cpp dan integrasi penyerahan muatan |
+| 17 Des 2026 | Oktaviana Deri | Aktifkan ADA_MODUL_OKTAVIANA pada main.cpp dan verifikasi skenario integrasi penuh |
