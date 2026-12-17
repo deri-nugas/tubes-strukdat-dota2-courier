@@ -2,6 +2,7 @@
 #include "mekanik2.h"
 #include "queue.h"
 #include "kargo.h"
+#include "hero_list.h"
 
 using namespace std;
 
@@ -26,5 +27,22 @@ void muatKurir(Queue &Q, Courier &K)
         K.sisaLangkah = JARAK_TRIP;
         cout << "Berhasil. Kurir memuat " << jumlah
              << " tiket dan berangkat (sisa langkah: " << K.sisaLangkah << ")." << endl;
+    }
+}
+
+void jalankanStep(Courier &K, List_Hero &LH)
+{
+    if (K.statusKurir != "BERJALAN") {
+        cout << "Gagal. Kurir tidak sedang berjalan (status saat ini: "
+             << K.statusKurir << ")." << endl;
+        return;
+    }
+
+    K.sisaLangkah--;
+    cout << "Kurir melangkah. Sisa langkah: " << K.sisaLangkah << "." << endl;
+
+    if (K.sisaLangkah <= 0) {
+        K.sisaLangkah = 0;
+        serahkanMuatan(K, LH);
     }
 }

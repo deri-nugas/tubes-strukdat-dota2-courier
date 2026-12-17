@@ -13,3 +13,4 @@
 | 17 Des 2026 | Azza Insanul Khalis | Penyusunan dokumentasi README.md, docs/catatan_kendala.md, docs/catatan_ai.md, dan COMMIT_LOG.md |
 | 17 Des 2026 | Oktaviana Deri | Aktifkan printInfo pada queue.cpp dan kargo.cpp menggunakan searchHero |
 | 17 Des 2026 | Oktaviana Deri | Implementasi hitungTiketHero, cekSlotHero, dan beliItem pada mekanik1.cpp |
+| 17 Des 2026 | Oktaviana Deri | Implementasi jalankanStep pada mekanik2.cpp dan integrasi penyerahan muatan |
